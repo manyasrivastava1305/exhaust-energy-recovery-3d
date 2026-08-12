@@ -29,9 +29,9 @@ export function EngineModel() {
   const { position, width, height, depth } = SYSTEM_DIMENSIONS.engine;
   const currentX = position[0] + (viewMode === "exploded" ? 4.0 : 0);
 
-  // 3-Cylinder Piston Positions along X axis inside Engine Block
-  const cylinderOffsets = [-0.95, 0.0, 0.95];
-  const phaseOffsets = [0, 2.09439, 4.18879]; // 120-degree firing order
+  // H-Series 6-Cylinder 8.0L Engine Piston Positions along X axis inside Engine Block
+  const cylinderOffsets = [-1.25, -0.75, -0.25, 0.25, 0.75, 1.25];
+  const phaseOffsets = [0, 4.18879, 2.09439, 0, 4.18879, 2.09439]; // 120-degree crank phase & firing offset (1-5-3-6-2-4)
 
   // Engine speed scales dynamically with engineLoad slider (0-100%)
   const speedFactor = (engineLoad / 75) * simulationSpeed;

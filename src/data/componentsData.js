@@ -4,16 +4,19 @@ export const COMPONENTS_DATA = {
   // Engine & Cylinders
   engine: {
     id: "engine",
-    title: "01 Engine — 3-Cylinder Combustion Source",
+    title: "01 Engine — H-Series 6-Cylinder 8.0L Combustion Source",
     category: "THERMAL POWER SOURCE",
-    sketchLabel: "Heavy Truck Diesel Engine Block",
+    sketchLabel: "H-Series 6-Cylinder 8.0L Diesel Engine Block",
     description:
-      "Heavy-duty 3-cylinder engine block operating on a 4-stroke thermal combustion cycle. Produces high-temperature (650°C), high-pressure exhaust gas stream driving the energy recovery loop.",
+      "Heavy-duty H-Series 6-cylinder 8.0L engine block operating on a 4-stroke thermal combustion cycle with 120° crank phase offset and 120° firing offset. Produces high-temperature (650°C), high-pressure exhaust gas stream driving the energy recovery loop.",
     coreFunction:
       "Converts chemical fuel energy into mechanical torque while discharging high-energy thermal exhaust into the recovery manifold.",
     specs: {
-      "Displacement": "7.2 Liters (3 x 2.4L Cylinders)",
-      "Firing Order": "1 - 3 - 2 (120° Phase Offset)",
+      "Engine Series": "H-Series",
+      "Displacement": "8.0 Liters (6 Cylinders)",
+      "Crank Phase Offset": "120°",
+      "Firing Offset": "120°",
+      "Firing Order": "1 - 5 - 3 - 6 - 2 - 4",
       "Exhaust Gas Temp": "650 °C at Nominal Load",
       "Combustion Peak Pressure": "165 bar",
       "Nominal Speed": "1,800 RPM",
@@ -22,27 +25,51 @@ export const COMPONENTS_DATA = {
 
   cylinder_1: {
     id: "cylinder_1",
-    title: "Cylinder C1 — Front Combustion Stage",
+    title: "Cylinder C1 — Front Combustion Stage 1",
     category: "RECIPROCATING COMBUSTION BORE",
-    description: "Front cylinder bore featuring reciprocating aluminum piston, dual overhead intake/exhaust valves, and top dead center combustion chamber.",
+    description: "Front cylinder bore featuring reciprocating piston with 120° crank phase offset and 120° firing offset.",
     coreFunction: "Initial stroke combustion delivering pressurized pulse into the front exhaust header.",
-    specs: { "Bore Diameter": "128 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
+    specs: { "Bore Inner Diameter": "115 mm", "Bore Outer Diameter": "125 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
   },
   cylinder_2: {
     id: "cylinder_2",
-    title: "Cylinder C2 — Center Combustion Stage",
+    title: "Cylinder C2 — Combustion Stage 2",
     category: "RECIPROCATING COMBUSTION BORE",
-    description: "Center cylinder bore with 120° crank offset, providing balanced mid-cycle combustion pulses.",
+    description: "Cylinder bore 2 with 120° crank phase offset and 120° firing offset.",
     coreFunction: "Sustains continuous fluid pressure buildup in main exhaust manifold.",
-    specs: { "Bore Diameter": "128 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
+    specs: { "Bore Inner Diameter": "115 mm", "Bore Outer Diameter": "125 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
   },
   cylinder_3: {
     id: "cylinder_3",
-    title: "Cylinder C3 — Rear Combustion Stage",
+    title: "Cylinder C3 — Combustion Stage 3",
     category: "RECIPROCATING COMBUSTION BORE",
-    description: "Rear cylinder bore directly adjacent to main exhaust pipe coupling flange.",
+    description: "Cylinder bore 3 with 120° crank phase offset and 120° firing offset.",
+    coreFunction: "Delivers smooth combustion pulses into exhaust manifold.",
+    specs: { "Bore Inner Diameter": "115 mm", "Bore Outer Diameter": "125 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
+  },
+  cylinder_4: {
+    id: "cylinder_4",
+    title: "Cylinder C4 — Combustion Stage 4",
+    category: "RECIPROCATING COMBUSTION BORE",
+    description: "Cylinder bore 4 with 120° crank phase offset and 120° firing offset.",
+    coreFunction: "Delivers smooth combustion pulses into exhaust manifold.",
+    specs: { "Bore Inner Diameter": "115 mm", "Bore Outer Diameter": "125 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
+  },
+  cylinder_5: {
+    id: "cylinder_5",
+    title: "Cylinder C5 — Combustion Stage 5",
+    category: "RECIPROCATING COMBUSTION BORE",
+    description: "Cylinder bore 5 with 120° crank phase offset and 120° firing offset.",
+    coreFunction: "Sustains fluid pressure in exhaust header.",
+    specs: { "Bore Inner Diameter": "115 mm", "Bore Outer Diameter": "125 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
+  },
+  cylinder_6: {
+    id: "cylinder_6",
+    title: "Cylinder C6 — Rear Combustion Stage 6",
+    category: "RECIPROCATING COMBUSTION BORE",
+    description: "Rear cylinder bore 6 directly adjacent to main exhaust pipe coupling flange.",
     coreFunction: "Final cylinder stroke stabilizing exhaust pulse stream entering ducting.",
-    specs: { "Bore Diameter": "128 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
+    specs: { "Bore Inner Diameter": "115 mm", "Bore Outer Diameter": "125 mm", "Stroke Length": "145 mm", "Peak Flame Temp": "1,850 °C" },
   },
 
   // Piping & Chamber
@@ -51,9 +78,9 @@ export const COMPONENTS_DATA = {
     title: "02 Main Exhaust Pipe",
     category: "FLUID TRANSPORT DUCT",
     sketchLabel: "Exhaust Ducting",
-    description: "Insulated stainless steel exhaust duct carrying hot pressurized exhaust gases directly from engine manifold to expansion chamber.",
+    description: "Insulated stainless steel exhaust duct carrying hot pressurized exhaust gases directly from H-Series engine manifold to expansion chamber.",
     coreFunction: "Preserves fluid thermal and kinetic enthalpy with minimal flow resistance.",
-    specs: { "Duct Inner Diameter": "210 mm", "Wall Thickness": "4.5 mm", "Insulation Rating": "Ceramic Fiber Layer" },
+    specs: { "Duct Inner Diameter": "115 mm", "Duct Outer Diameter": "125 mm", "Wall Thickness": "5.0 mm", "Insulation Rating": "Ceramic Fiber Layer" },
   },
 
   mufflerChamber: {
@@ -63,7 +90,7 @@ export const COMPONENTS_DATA = {
     sketchLabel: "Large Oval Muffler Chamber",
     description: "Large oval chamber acting as a pressure accumulation reservoir to damp combustion pressure spikes into a smooth continuous gas flow.",
     coreFunction: "Transforms pulsating exhaust bursts into a stable high-pressure plenum for nozzle entry.",
-    specs: { "Chamber Volume": "48.5 Liters", "Internal Baffle": "Perforated Diffuser Core", "Operating Pressure": "3.8 bar" },
+    specs: { "Chamber Volume": "45.0 Liters (~40–50 L)", "Operating Pressure": "1.1 bar absolute", "Internal Baffle": "Perforated Diffuser Core" },
   },
 
   nozzle: {
@@ -73,7 +100,7 @@ export const COMPONENTS_DATA = {
     sketchLabel: "Restricted Diameter Passage",
     description: "Convergent nozzle section with decreasing cross-sectional area accelerating exhaust stream according to Bernoulli's principle.",
     coreFunction: "Converts static fluid pressure into high-speed kinetic velocity jet (>140 m/s) striking Turbine Stage T1.",
-    specs: { "Area Contraction Ratio": "4.2 : 1", "Exit Velocity": "145 m/s", "Nozzle Angle": "14.5 Degrees" },
+    specs: { "Area Contraction Ratio": "2.5 : 1 (~2.0–3.0 : 1)", "Exit Velocity": "145 m/s", "Nozzle Angle": "14.5 Degrees" },
   },
 
   // 12 Separate Turbines in Series
@@ -139,7 +166,7 @@ export const COMPONENTS_DATA = {
     sketchLabel: "Generator G",
     description: "Industrial electromechanical generator with multi-pole rotor core and copper armature windings driven directly by common shaft.",
     coreFunction: "Converts rotational mechanical power into clean high-voltage electrical current.",
-    specs: { "Peak Electrical Output": "35 kW", "Voltage": "400 V DC (Rectified)", "Efficiency": "94.2%" },
+    specs: { "Peak Electrical Output": "40 kW", "Voltage": "400 V DC (Rectified)", "Efficiency": "94.2%" },
   },
 
   powerElectronics: {
@@ -157,9 +184,9 @@ export const COMPONENTS_DATA = {
     title: "11 Vehicle Battery Pack",
     category: "ELECTRICAL ENERGY STORAGE",
     sketchLabel: "Vehicle Battery Pack",
-    description: "Heavy-duty lithium-ion traction battery pack storing recovered electrical energy for vehicle propulsion and auxiliary systems.",
+    description: "Heavy-duty Nickel-Metal Hydride (NiMH) or Lithium-Ion (Li-ion) traction battery pack (40 kW capacity) storing recovered electrical energy for vehicle propulsion and auxiliary systems.",
     coreFunction: "Stores recovered energy, offsetting engine alternator load and reducing vehicle fuel consumption by 8-12%.",
-    specs: { "Capacity": "45 kWh", "Nominal Voltage": "400 V", "Chemistry": "NMC Lithium-Ion" },
+    specs: { "Capacity": "40 kW", "Chemistry": "Nickel-Metal Hydride (NiMH) / Lithium-Ion (Li-ion)", "Nominal Voltage": "400 V" },
   },
 
   exhaustOutlet: {

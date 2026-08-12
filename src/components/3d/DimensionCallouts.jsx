@@ -15,7 +15,7 @@ export function DimensionCallouts() {
       num: "01",
       pos: [15.5, 7.2, -3.2],
       anchor: [15.5, 1.8, 0],
-      title: "01 ENGINE (3-CYLINDER)",
+      title: "01 ENGINE (H-SERIES 6-CYL)",
       desc: "Fuel combustion produces high-pressure, high-temp exhaust gas",
     },
     {
